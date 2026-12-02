@@ -10,7 +10,7 @@ redirect_from:
 
 I'm an assistant professor at [San Diego State University (SDSU)](https://www.sdsu.edu/) and a member of the [Cybersecurity Center](https://cyber.sdsu.edu/). I joined SDSU in August 2025.
 
-I received my Ph.D. in Computer Science from Indiana University Bloomington in July 2025, advised by **XiaoFeng Wang** and **Luyi Xing**, and my B.Eng. in Information Security from Xidian University in 2019. I was a research intern at Samsung Research America from February to May 2024.
+I received my Ph.D. in Computer Science from Indiana University Bloomington in July 2025, advised by **[XiaoFeng Wang]** and **[Luyi Xing]**, and my B.Eng. in Information Security from Xidian University in 2019. I was a research intern at Samsung Research America from February to May 2024.
 
 My research focuses on **software supply chain, mobile, and IoT security and privacy**. I use program analysis, machine learning, large language models (LLMs), and formal verification to uncover new attack vectors and emerging privacy issues in these and other evolving ecosystems.
 
@@ -44,7 +44,7 @@ My research focuses on **software supply chain, mobile, and IoT security and pri
 - (2026) I am reviewing for IEEE Transactions on Dependable and Secure Computing (TDSC).
 - (09/2025) [LineBreaker]({{ '/publications/#linebreaker' | relative_url }}), our work on finding token-inconsistency bugs with LLMs, was accepted to ASE 2025.
 - (08/2025) I joined San Diego State University as an assistant professor.
-- (07/2025) I received my Ph.D. in Computer Science from Indiana University Bloomington, advised by XiaoFeng Wang and Luyi Xing.
+- (07/2025) I received my Ph.D. in Computer Science from Indiana University Bloomington, advised by [XiaoFeng Wang] and [Luyi Xing].
 - (01/2025) I will serve on the program committee of [SafeThings 2025](https://safethings25.ieee-security.org/#organization).
 - (08/2024) [USENIX Security 2024](https://www.usenix.org/conference/usenixsecurity24/call-for-papers) took place on August 14–16; I served on its [Artifact Evaluation Committee](https://www.usenix.org/conference/usenixsecurity24/call-for-artifacts).
 - (07/2024) Our paper on [fake evidence generators]({{ '/publications/#fake-evidence-generators' | relative_url }}) appeared at IEEE EuroS&amp;P 2024.
@@ -65,3 +65,6 @@ My research focuses on **software supply chain, mobile, and IoT security and pri
 - HackIN: 2nd place in 2022; 1st place in 2019.
 - Security Hall of Fame acknowledgments: Opera, 2019; Tencent, 2018.
 - First Prize, National Student Information Security Competition, 2017; First Prize, National Student Cryptography Competition, 2016.
+
+[XiaoFeng Wang]: https://wangxiaofeng7.github.io/
+[Luyi Xing]: https://www.xing-luyi.com/
